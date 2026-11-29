@@ -232,7 +232,7 @@
             "open_issues": 249,
             "owner": "CISOfy",
             "repo": "lynis",
-            "stars": 16858,
+            "stars": 16859,
             "topics": [
               "auditing",
               "compliance",
@@ -483,7 +483,7 @@
             "open_issues": 3,
             "owner": "apple",
             "repo": "darwin-xnu",
-            "stars": 11272,
+            "stars": 11274,
             "topics": [
               "kernel"
             ]
@@ -742,11 +742,11 @@
             "id": 7077690,
             "language": "Objective-C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T09:32:37Z",
-            "open_issues": 411,
+            "last_commit": "2026-11-29T09:44:49Z",
+            "open_issues": 404,
             "owner": "darlinghq",
             "repo": "darling",
-            "stars": 13855,
+            "stars": 13858,
             "topics": []
           },
           "title": "Darling",
@@ -1073,7 +1073,7 @@
             "open_issues": 0,
             "owner": "herrbischoff",
             "repo": "awesome-macos-command-line",
-            "stars": 31141,
+            "stars": 31146,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1287,7 +1287,7 @@
             "id": 1222452390,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:56:11Z",
+            "last_commit": "2026-11-28T13:08:13Z",
             "open_issues": 2,
             "owner": "thousandflowers",
             "repo": "Raccoon",
@@ -1324,7 +1324,7 @@
             "open_issues": 11,
             "owner": "sorkila",
             "repo": "lockpaw",
-            "stars": 189,
+            "stars": 191,
             "topics": [
               "ai-agents",
               "amphetamine-alternative",
@@ -1414,7 +1414,7 @@
             "open_issues": 176,
             "owner": "n1nj4sec",
             "repo": "pupy",
-            "stars": 9011,
+            "stars": 9010,
             "topics": [
               "android",
               "backdoor",
@@ -1509,7 +1509,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:51:19.843Z",
+    "last_updated": "2026-11-29T09:54:26.000Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of OSX and iOS security resources",
