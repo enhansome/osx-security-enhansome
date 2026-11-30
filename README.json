@@ -18,7 +18,7 @@
             "open_issues": 6,
             "owner": "writeups",
             "repo": "iOS",
-            "stars": 1113,
+            "stars": 1114,
             "topics": []
           },
           "title": "iOS vulnerability write-up",
@@ -232,7 +232,7 @@
             "open_issues": 249,
             "owner": "CISOfy",
             "repo": "lynis",
-            "stars": 16859,
+            "stars": 16858,
             "topics": [
               "auditing",
               "compliance",
@@ -506,7 +506,7 @@
             "open_issues": 20,
             "owner": "tylerha97",
             "repo": "awesome-reversing",
-            "stars": 4528,
+            "stars": 4527,
             "topics": []
           },
           "title": "Awesome Reversing",
@@ -742,11 +742,11 @@
             "id": 7077690,
             "language": "Objective-C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T09:44:49Z",
-            "open_issues": 404,
+            "last_commit": "2026-11-30T10:48:12Z",
+            "open_issues": 405,
             "owner": "darlinghq",
             "repo": "darling",
-            "stars": 13858,
+            "stars": 13863,
             "topics": []
           },
           "title": "Darling",
@@ -865,7 +865,7 @@
             "open_issues": 1,
             "owner": "pirate",
             "repo": "security-growler",
-            "stars": 872,
+            "stars": 871,
             "topics": [
               "alerts",
               "ids",
@@ -1225,7 +1225,7 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2026-11-24T01:03:24Z",
-            "open_issues": 43,
+            "open_issues": 44,
             "owner": "chipsec",
             "repo": "chipsec",
             "stars": 3335,
@@ -1287,7 +1287,7 @@
             "id": 1222452390,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-28T13:08:13Z",
+            "last_commit": "2026-11-29T13:28:21Z",
             "open_issues": 2,
             "owner": "thousandflowers",
             "repo": "Raccoon",
@@ -1414,7 +1414,7 @@
             "open_issues": 176,
             "owner": "n1nj4sec",
             "repo": "pupy",
-            "stars": 9010,
+            "stars": 9009,
             "topics": [
               "android",
               "backdoor",
@@ -1486,7 +1486,7 @@
             "open_issues": 44,
             "owner": "Marten4n6",
             "repo": "EvilOSX",
-            "stars": 2431,
+            "stars": 2430,
             "topics": [
               "backdoor",
               "mac",
@@ -1509,7 +1509,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:54:26.000Z",
+    "last_updated": "2026-11-30T11:09:47.447Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of OSX and iOS security resources",
@@ -1521,7 +1521,7 @@
       "open_issues": 0,
       "owner": "kai5263499",
       "repo": "osx-security-awesome",
-      "stars": 795,
+      "stars": 794,
       "topics": [
         "awesome",
         "awesome-list",
