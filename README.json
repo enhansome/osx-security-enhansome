@@ -229,10 +229,10 @@
             "language": "Shell",
             "license": "GPL-3.0",
             "last_commit": "2026-11-20T23:35:47Z",
-            "open_issues": 249,
+            "open_issues": 252,
             "owner": "CISOfy",
             "repo": "lynis",
-            "stars": 16858,
+            "stars": 16865,
             "topics": [
               "auditing",
               "compliance",
@@ -506,7 +506,7 @@
             "open_issues": 20,
             "owner": "tylerha97",
             "repo": "awesome-reversing",
-            "stars": 4527,
+            "stars": 4526,
             "topics": []
           },
           "title": "Awesome Reversing",
@@ -742,11 +742,11 @@
             "id": 7077690,
             "language": "Objective-C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T10:48:12Z",
-            "open_issues": 405,
+            "last_commit": "2026-12-01T18:16:28Z",
+            "open_issues": 418,
             "owner": "darlinghq",
             "repo": "darling",
-            "stars": 13863,
+            "stars": 13875,
             "topics": []
           },
           "title": "Darling",
@@ -1027,7 +1027,7 @@
             "open_issues": 47,
             "owner": "create-dmg",
             "repo": "create-dmg",
-            "stars": 2664,
+            "stars": 2665,
             "topics": [
               "bash",
               "dmg",
@@ -1073,7 +1073,7 @@
             "open_issues": 0,
             "owner": "herrbischoff",
             "repo": "awesome-macos-command-line",
-            "stars": 31146,
+            "stars": 31148,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1225,7 +1225,7 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2026-11-24T01:03:24Z",
-            "open_issues": 44,
+            "open_issues": 45,
             "owner": "chipsec",
             "repo": "chipsec",
             "stars": 3335,
@@ -1287,7 +1287,7 @@
             "id": 1222452390,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:28:21Z",
+            "last_commit": "2026-11-30T15:36:01Z",
             "open_issues": 2,
             "owner": "thousandflowers",
             "repo": "Raccoon",
@@ -1509,7 +1509,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T11:09:47.447Z",
+    "last_updated": "2026-12-01T18:44:29.272Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of OSX and iOS security resources",
