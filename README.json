@@ -18,7 +18,7 @@
             "open_issues": 6,
             "owner": "writeups",
             "repo": "iOS",
-            "stars": 1114,
+            "stars": 1113,
             "topics": []
           },
           "title": "iOS vulnerability write-up",
@@ -232,7 +232,7 @@
             "open_issues": 252,
             "owner": "CISOfy",
             "repo": "lynis",
-            "stars": 16865,
+            "stars": 16868,
             "topics": [
               "auditing",
               "compliance",
@@ -742,11 +742,11 @@
             "id": 7077690,
             "language": "Objective-C",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T18:16:28Z",
-            "open_issues": 418,
+            "last_commit": "2026-12-02T23:47:28Z",
+            "open_issues": 411,
             "owner": "darlinghq",
             "repo": "darling",
-            "stars": 13875,
+            "stars": 13880,
             "topics": []
           },
           "title": "Darling",
@@ -1073,7 +1073,7 @@
             "open_issues": 0,
             "owner": "herrbischoff",
             "repo": "awesome-macos-command-line",
-            "stars": 31148,
+            "stars": 31150,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1207,7 +1207,7 @@
             "open_issues": 90,
             "owner": "samyk",
             "repo": "poisontap",
-            "stars": 6484,
+            "stars": 6483,
             "topics": []
           },
           "title": "PoisonTap",
@@ -1224,11 +1224,11 @@
             "id": 17494082,
             "language": "Python",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-24T01:03:24Z",
-            "open_issues": 45,
+            "last_commit": "2026-12-02T01:03:41Z",
+            "open_issues": 41,
             "owner": "chipsec",
             "repo": "chipsec",
-            "stars": 3335,
+            "stars": 3336,
             "topics": [
               "firmware",
               "firmware-security",
@@ -1287,7 +1287,7 @@
             "id": 1222452390,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:36:01Z",
+            "last_commit": "2026-12-01T22:44:31Z",
             "open_issues": 2,
             "owner": "thousandflowers",
             "repo": "Raccoon",
@@ -1509,7 +1509,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:44:29.272Z",
+    "last_updated": "2026-12-02T23:55:57.885Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of OSX and iOS security resources",
